@@ -1,5 +1,3 @@
-# 🎭 RP Matchmaker Wiki
-
 Welcome to the official wiki for the **RP Matchmaker** project — a web app designed to help writers connect and match for long-form roleplay based on shared interests, tropes, and writing styles.
 
 This wiki includes:
